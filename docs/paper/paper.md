@@ -737,8 +737,8 @@ subscription.
 
 # Reproducibility {.unnumbered}
 
-We release the following at https://github.com/ShaynHornik/claude-weight-editors. An archived copy with a DOI is on
-Zenodo (the DOI is listed in the repository README).
+We release the following at https://github.com/ShaynHornik/claude-weight-editors. An archived copy is on
+Zenodo, DOI [10.5281/zenodo.24714840](https://doi.org/10.5281/zenodo.24714840) (all versions).
 
 - the harness, edit server, edit operations, controls, orchestrator, analysis script and tests;
 - the fixed split file and the exact editor brief (Appendix A);

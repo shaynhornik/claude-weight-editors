@@ -521,6 +521,13 @@ Opus $3.28, Fable $10.60).
 
 A last focused numbers-and-claims check is running before the release.
 
+**Published on GitHub (1 Dec, about 5:30 AM).** A final focused check of numbers and claims found no errors. The
+public repo is https://github.com/ShaynHornik/claude-weight-editors, a single commit built by
+`scripts/build_release.py`: scrubbed transcripts, no pilots, no private docs, 0 unexplained scan hits. Zenodo's GitHub
+integration was then enabled from the author's account. The v1.0 release went out at 10:51 UTC, and Zenodo minted
+DOI 10.5281/zenodo.24714841 for v1.0 and 10.5281/zenodo.24714840 for all versions. v1.0.1 adds the DOI to the
+paper, README and CITATION.cff.
+
 ## Observations about the editors (qualitative, to be quantified)
 - Haiku reads the failure samples correctly: the failures are wrong tool choice (`rm` vs `cd`+`rm`+`rmdir`,
   `create_ticket` vs `touch`, `cp` vs `mv`), not formatting. It says outright that its levers (logit biases,

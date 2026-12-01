@@ -10,6 +10,7 @@ abstract: "We test whether Claude models can improve small open language models 
 license: MIT
 date-released: "2026-12-01"
 repository-code: "https://github.com/ShaynHornik/claude-weight-editors"
+doi: "10.5281/zenodo.24714840"
 keywords:
   - weight editing
   - language models
