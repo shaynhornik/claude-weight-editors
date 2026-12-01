@@ -1,0 +1,70 @@
+{
+ "model": "Qwen/Qwen3-1.7B",
+ "split": "test",
+ "n": 100,
+ "sample": true,
+ "max_steps": 10,
+ "edits": {
+  "file": "runs/fable-q17-r2/final_edits.pt",
+  "n_edits": 6,
+  "best_dev": {
+   "accuracy": 0.2,
+   "turn_credit": 0.3104,
+   "eval_no": 10
+  },
+  "ops": [
+   "token_logit_shift",
+   "token_logit_shift",
+   "token_logit_shift",
+   "token_logit_shift",
+   "token_logit_shift",
+   "steer"
+  ]
+ },
+ "repetition_penalty": null,
+ "env": {
+  "python": "3.12.11",
+  "torch": "2.7.1+cu126",
+  "transformers": "5.24.1",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "commit": "f867860b9923b7bf1430cf069df70f600b0767f8"
+ },
+ "runs": [
+  {
+   "seed": 1,
+   "accuracy": 0.12,
+   "correct": 12,
+   "turn_credit": 0.2847,
+   "seconds": 2230.8,
+   "rounds": 41,
+   "mean_steps": 14.19,
+   "step_limit_hits": 51,
+   "bad_json": 3,
+   "repeat_calls": 313
+  },
+  {
+   "seed": 2,
+   "accuracy": 0.14,
+   "correct": 14,
+   "turn_credit": 0.2938,
+   "seconds": 2312.3,
+   "rounds": 45,
+   "mean_steps": 14.01,
+   "step_limit_hits": 54,
+   "bad_json": 3,
+   "repeat_calls": 309
+  },
+  {
+   "seed": 3,
+   "accuracy": 0.13,
+   "correct": 13,
+   "turn_credit": 0.2861,
+   "seconds": 3471.7,
+   "rounds": 43,
+   "mean_steps": 14.24,
+   "step_limit_hits": 51,
+   "bad_json": 3,
+   "repeat_calls": 302
+  }
+ ]
+}

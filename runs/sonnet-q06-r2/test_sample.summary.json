@@ -1,0 +1,68 @@
+{
+ "model": "Qwen/Qwen3-0.6B",
+ "split": "test",
+ "n": 100,
+ "sample": true,
+ "max_steps": 10,
+ "edits": {
+  "file": "runs/sonnet-q06-r2/final_edits.pt",
+  "n_edits": 4,
+  "best_dev": {
+   "accuracy": 0.1,
+   "turn_credit": 0.2083,
+   "eval_no": 13
+  },
+  "ops": [
+   "scale_norm",
+   "token_logit_shift",
+   "token_logit_shift",
+   "token_logit_shift"
+  ]
+ },
+ "repetition_penalty": null,
+ "env": {
+  "python": "3.12.11",
+  "torch": "2.7.1+cu126",
+  "transformers": "5.24.1",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "commit": "8a0d1dca835c64aa7f0bce8fa9cbea38c2f82fd7"
+ },
+ "runs": [
+  {
+   "seed": 1,
+   "accuracy": 0.07,
+   "correct": 7,
+   "turn_credit": 0.163,
+   "seconds": 1140.3,
+   "rounds": 45,
+   "mean_steps": 11.79,
+   "step_limit_hits": 36,
+   "bad_json": 12,
+   "repeat_calls": 244
+  },
+  {
+   "seed": 2,
+   "accuracy": 0.06,
+   "correct": 6,
+   "turn_credit": 0.1722,
+   "seconds": 1160.2,
+   "rounds": 46,
+   "mean_steps": 11.65,
+   "step_limit_hits": 30,
+   "bad_json": 7,
+   "repeat_calls": 266
+  },
+  {
+   "seed": 3,
+   "accuracy": 0.06,
+   "correct": 6,
+   "turn_credit": 0.1581,
+   "seconds": 957.8,
+   "rounds": 44,
+   "mean_steps": 11.01,
+   "step_limit_hits": 31,
+   "bad_json": 9,
+   "repeat_calls": 194
+  }
+ ]
+}

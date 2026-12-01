@@ -1,0 +1,65 @@
+{
+ "model": "Qwen/Qwen3-0.6B",
+ "split": "test",
+ "n": 100,
+ "sample": true,
+ "max_steps": 10,
+ "edits": {
+  "file": "runs/climb-q06-r2/final_edits.pt",
+  "n_edits": 1,
+  "best_dev": {
+   "accuracy": 0.05,
+   "turn_credit": 0.125,
+   "eval_no": 3
+  },
+  "ops": [
+   "scale_attn_heads"
+  ]
+ },
+ "repetition_penalty": null,
+ "env": {
+  "python": "3.12.11",
+  "torch": "2.7.1+cu126",
+  "transformers": "5.24.1",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "commit": "8a0d1dca835c64aa7f0bce8fa9cbea38c2f82fd7"
+ },
+ "runs": [
+  {
+   "seed": 1,
+   "accuracy": 0.05,
+   "correct": 5,
+   "turn_credit": 0.127,
+   "seconds": 624.7,
+   "rounds": 13,
+   "mean_steps": 7.2,
+   "step_limit_hits": 0,
+   "bad_json": 5,
+   "repeat_calls": 4
+  },
+  {
+   "seed": 2,
+   "accuracy": 0.06,
+   "correct": 6,
+   "turn_credit": 0.1538,
+   "seconds": 700.7,
+   "rounds": 17,
+   "mean_steps": 7.4,
+   "step_limit_hits": 0,
+   "bad_json": 4,
+   "repeat_calls": 10
+  },
+  {
+   "seed": 3,
+   "accuracy": 0.06,
+   "correct": 6,
+   "turn_credit": 0.1389,
+   "seconds": 595.8,
+   "rounds": 17,
+   "mean_steps": 7.48,
+   "step_limit_hits": 0,
+   "bad_json": 2,
+   "repeat_calls": 12
+  }
+ ]
+}

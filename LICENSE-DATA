@@ -1,0 +1,20 @@
+Data license
+
+The code in this repository is licensed under the MIT License (see LICENSE).
+
+The following are licensed under the Creative Commons Attribution 4.0 International
+license (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/legalcode):
+
+  - the paper and all other documents under docs/ (including the lab notebook);
+  - the experimental data: results/, runs/ (per-task results, tool-call logs, stop records,
+    editor transcripts, replayable edit files), orchestrator logs;
+  - the analysis outputs under analysis/out/.
+
+You may share and adapt this material for any purpose, including commercially, if you give
+appropriate credit (cite the paper and this repository; see CITATION.cff), link to the license,
+and indicate if changes were made.
+
+Exceptions. Benchmark task text (BFCL tool definitions, user turns and reference calls) that
+appears inside per-task result files belongs to the BFCL project and keeps its upstream license.
+Model outputs of the Qwen3 students are subject to the Qwen3 license terms. Cited references in the
+reading list remain the property of their authors.

@@ -1,0 +1,109 @@
+2026-11-27 10:16:54 haiku-q06-r1: editing already finished earlier; going straight to the test eval
+2026-11-27 10:16:55 HANDOFF from VPS: local orchestrator started; resuming haiku-q06-r1 at its test eval
+2026-11-27 10:59:08 haiku-q06-r1: TEST greedy accuracy=0.05 turn_credit=0.1364
+2026-11-27 11:03:30 sonnet-q06-r1: server ready (232s incl. free base eval); editor=claude-sonnet-5-5
+2026-11-27 13:26:35 sonnet-q06-r1: stops [{'stop': 0, 'budget_left': 0.4, 'returncode': 0}]
+2026-11-27 13:26:35 sonnet-q06-r1: editor exited 0 
+2026-11-27 13:26:35 sonnet-q06-r1: editing done in 143.1 min; {'saved': True, 'n_edits': 2, 'best_dev': [0.075, 0.1833]}
+2026-11-27 14:38:25 sonnet-q06-r1: TEST greedy accuracy=0.04 turn_credit=0.1439
+2026-11-27 14:42:52 climb-q06-r1: server ready (235s incl. free base eval); editor=climb
+2026-11-27 16:05:54 climb-q06-r1: editing done in 83.0 min; already finished by the editor (URLError)
+2026-11-27 16:05:55 climb-q06-r1: no edits kept; test = base results (copied)
+2026-11-27 16:05:55 climb-q06-r1: TEST greedy accuracy=0.04 turn_credit=0.1185 (base)
+2026-11-27 16:05:55 STOP file present; exiting between jobs
+2026-11-27 16:11:01 opus-q06-r1: server ready (236s incl. free base eval); editor=claude-opus-5-5 effort=medium
+2026-11-27 18:55:43 opus-q06-r1: stops [{'stop': 0, 'budget_left': 8.1, 'returncode': 0}, {'stop': 1, 'budget_left': 0.1, 'returncode': 0}]
+2026-11-27 18:55:43 opus-q06-r1: editor exited 0 
+2026-11-27 18:55:43 opus-q06-r1: editing done in 164.7 min; {'saved': True, 'n_edits': 3, 'best_dev': [0.075, 0.1896]}
+2026-11-27 20:28:53 opus-q06-r1: TEST greedy accuracy=0.06 turn_credit=0.1653
+2026-11-27 20:33:07 random-q06-r1: server ready (223s incl. free base eval); editor=random
+2026-11-27 21:55:50 random-q06-r1: editing done in 82.7 min; already finished by the editor (URLError)
+2026-11-27 21:55:52 random-q06-r1: no edits kept; test = base results (copied)
+2026-11-27 21:55:52 random-q06-r1: TEST greedy accuracy=0.04 turn_credit=0.1185 (base)
+2026-11-27 22:02:45 haiku-q17-r1: server ready (381s incl. free base eval); editor=claude-haiku-5-5 effort=medium
+2026-11-28 00:15:15 haiku-q17-r1: stops [{'stop': 0, 'budget_left': 16.7, 'returncode': 0}, {'stop': 1, 'budget_left': 9.7, 'returncode': 0}, {'stop': 2, 'budget_left': 4.7, 'returncode': 0}, {'stop': 3, 'budget_left': 3.7, 'returncode': 0}, {'stop': 4, 'budget_left': 0.7, 'returncode': 0}]
+2026-11-28 00:15:15 haiku-q17-r1: editor exited 0 
+2026-11-28 00:15:15 haiku-q17-r1: editing done in 132.5 min; {'saved': True, 'n_edits': 3, 'best_dev': [0.1, 0.1812]}
+2026-11-28 01:16:26 haiku-q17-r1: TEST greedy accuracy=0.1 turn_credit=0.2304
+2026-11-28 01:23:03 sonnet-q17-r1: server ready (366s incl. free base eval); editor=claude-sonnet-5-5 effort=medium
+2026-11-28 04:29:46 sonnet-q17-r1: stops [{'stop': 0, 'budget_left': 0.5, 'returncode': 0}]
+2026-11-28 04:29:46 sonnet-q17-r1: editor exited 0 
+2026-11-28 04:29:46 sonnet-q17-r1: editing done in 186.7 min; {'saved': True, 'n_edits': 6, 'best_dev': [0.175, 0.2954]}
+2026-11-28 06:24:35 sonnet-q17-r1: TEST greedy accuracy=0.15 turn_credit=0.2889
+2026-11-28 06:28:52 fable-q06-r1: server ready (227s incl. free base eval); editor=claude-fable-5-2 effort=medium
+2026-11-28 09:49:18 fable-q06-r1: stops [{'stop': 0, 'budget_left': 13.3, 'returncode': 0}, {'stop': 1, 'budget_left': 0.0, 'returncode': 0}]
+2026-11-28 09:49:18 fable-q06-r1: editor exited 0 
+2026-11-28 09:49:18 fable-q06-r1: editing done in 200.4 min; {'saved': True, 'n_edits': 2, 'best_dev': [0.1, 0.2083]}
+2026-11-28 11:04:42 fable-q06-r1: TEST greedy accuracy=0.05 turn_credit=0.1611
+2026-11-28 11:11:15 opus-q17-r1: server ready (362s incl. free base eval); editor=claude-opus-5-5 effort=medium
+2026-11-28 13:26:45 opus-q17-r1: stops [{'stop': 0, 'budget_left': 0.5, 'returncode': 0}]
+2026-11-28 13:26:45 opus-q17-r1: editor exited 0 
+2026-11-28 13:26:45 opus-q17-r1: editing done in 135.5 min; {'saved': True, 'n_edits': 1, 'best_dev': [0.075, 0.1562]}
+2026-11-28 14:30:44 opus-q17-r1: TEST greedy accuracy=0.1 turn_credit=0.229
+2026-11-28 14:30:44 STOP file present; exiting between jobs
+2026-11-28 14:49:57 climb-q17-r1: server ready (356s incl. free base eval); editor=climb
+2026-11-28 16:59:15 climb-q17-r1: editing done in 129.3 min; already finished by the editor (URLError)
+2026-11-28 17:58:53 climb-q17-r1: TEST greedy accuracy=0.1 turn_credit=0.2254
+2026-11-28 18:05:23 fable-q17-r1: server ready (359s incl. free base eval); editor=claude-fable-5-2 effort=medium
+2026-11-28 21:48:54 fable-q17-r1: stops [{'stop': 0, 'budget_left': 0.7, 'returncode': 0}]
+2026-11-28 21:48:54 fable-q17-r1: editor exited 0 
+2026-11-28 21:48:54 fable-q17-r1: editing done in 223.5 min; {'saved': True, 'n_edits': 1, 'best_dev': [0.1, 0.2221]}
+2026-11-28 23:46:07 fable-q17-r1: TEST greedy accuracy=0.1 turn_credit=0.2671
+2026-11-28 23:53:24 random-q17-r1: server ready (404s incl. free base eval); editor=random
+2026-11-29 02:07:17 random-q17-r1: editing done in 133.9 min; already finished by the editor (URLError)
+2026-11-29 03:14:49 random-q17-r1: TEST greedy accuracy=0.1 turn_credit=0.2257
+2026-11-29 03:55:16 settings-rp1.1-q06: TEST greedy accuracy=0.03 turn_credit=0.1155
+2026-11-29 05:04:17 settings-rp1.1-q17: TEST greedy accuracy=0.09 turn_credit=0.2027
+2026-11-29 05:08:50 haiku-q06-r2: server ready (242s incl. free base eval); editor=claude-haiku-5-5 effort=medium
+2026-11-29 06:52:23 haiku-q06-r2: stops [{'stop': 0, 'budget_left': 13.8, 'returncode': 0}, {'stop': 1, 'budget_left': 0.8, 'returncode': 0}]
+2026-11-29 06:52:23 haiku-q06-r2: editor exited 0 
+2026-11-29 06:52:23 haiku-q06-r2: editing done in 103.6 min; {'saved': True, 'n_edits': 1, 'best_dev': [0.05, 0.1375]}
+2026-11-29 07:42:32 haiku-q06-r2: TEST greedy accuracy=0.05 turn_credit=0.1364
+2026-11-29 07:47:19 sonnet-q06-r2: server ready (257s incl. free base eval); editor=claude-sonnet-5-5 effort=medium
+2026-11-29 10:21:44 sonnet-q06-r2: stops [{'stop': 0, 'budget_left': 0.7, 'returncode': 0}]
+2026-11-29 10:21:44 sonnet-q06-r2: editor exited 0 
+2026-11-29 10:21:44 sonnet-q06-r2: editing done in 154.4 min; {'saved': True, 'n_edits': 4, 'best_dev': [0.1, 0.2083]}
+2026-11-29 11:41:24 sonnet-q06-r2: TEST greedy accuracy=0.06 turn_credit=0.1714
+2026-11-29 11:45:47 climb-q06-r2: server ready (232s incl. free base eval); editor=climb
+2026-11-29 13:07:14 climb-q06-r2: editing done in 81.5 min; already finished by the editor (URLError)
+2026-11-29 13:50:53 climb-q06-r2: TEST greedy accuracy=0.06 turn_credit=0.134
+2026-11-29 13:55:17 random-q06-r2: server ready (233s incl. free base eval); editor=random
+2026-11-29 15:24:43 random-q06-r2: editing done in 89.4 min; already finished by the editor (URLError)
+2026-11-29 16:05:13 random-q06-r2: TEST greedy accuracy=0.05 turn_credit=0.1322
+2026-11-29 16:12:13 haiku-q17-r2: server ready (389s incl. free base eval); editor=claude-haiku-5-5 effort=medium
+2026-11-29 18:34:34 haiku-q17-r2: stops [{'stop': 0, 'budget_left': 14.8, 'returncode': 0}, {'stop': 1, 'budget_left': 9.6, 'returncode': 0}, {'stop': 2, 'budget_left': 7.6, 'returncode': 0}, {'stop': 3, 'budget_left': 5.6, 'returncode': 0}, {'stop': 4, 'budget_left': 4.6, 'returncode': 0}, {'stop': 5, 'budget_left': 2.6, 'returncode': 0}, {'stop': 6, 'budget_left': 1.6, 'returncode': 0}]
+2026-11-29 18:34:34 haiku-q17-r2: editor exited 0 
+2026-11-29 18:34:34 haiku-q17-r2: editing done in 142.4 min; {'saved': True, 'n_edits': 4, 'best_dev': [0.075, 0.1663]}
+2026-11-29 19:41:29 haiku-q17-r2: TEST greedy accuracy=0.1 turn_credit=0.227
+2026-11-29 19:48:03 sonnet-q17-r2: server ready (362s incl. free base eval); editor=claude-sonnet-5-5 effort=medium
+2026-11-29 23:06:06 sonnet-q17-r2: stops [{'stop': 0, 'budget_left': 0.8, 'returncode': 0}]
+2026-11-29 23:06:06 sonnet-q17-r2: editor exited 0 
+2026-11-29 23:06:06 sonnet-q17-r2: editing done in 198.1 min; {'saved': True, 'n_edits': 4, 'best_dev': [0.125, 0.2662]}
+2026-11-30 00:27:28 sonnet-q17-r2: TEST greedy accuracy=0.12 turn_credit=0.2744
+2026-11-30 00:31:59 opus-q06-r2: server ready (239s incl. free base eval); editor=claude-opus-5-5 effort=medium
+2026-11-30 03:15:11 opus-q06-r2: stops [{'stop': 0, 'budget_left': 0.3, 'returncode': 0}]
+2026-11-30 03:15:11 opus-q06-r2: editor exited 0 
+2026-11-30 03:15:11 opus-q06-r2: editing done in 163.2 min; {'saved': True, 'n_edits': 2, 'best_dev': [0.1, 0.2146]}
+2026-11-30 04:54:31 opus-q06-r2: TEST greedy accuracy=0.06 turn_credit=0.1672
+2026-11-30 04:59:18 fable-q06-r2: server ready (257s incl. free base eval); editor=claude-fable-5-2 effort=medium
+2026-11-30 07:20:43 fable-q06-r2: stops [{'stop': 0, 'budget_left': 4.4, 'returncode': 0}, {'stop': 1, 'budget_left': 0.4, 'returncode': 0}]
+2026-11-30 07:20:43 fable-q06-r2: editor exited 0 
+2026-11-30 07:20:43 fable-q06-r2: editing done in 141.4 min; {'saved': True, 'n_edits': 3, 'best_dev': [0.075, 0.1979]}
+2026-11-30 08:44:10 fable-q06-r2: TEST greedy accuracy=0.07 turn_credit=0.1854
+2026-11-30 08:50:57 opus-q17-r2: server ready (377s incl. free base eval); editor=claude-opus-5-5 effort=medium
+2026-11-30 12:37:16 opus-q17-r2: stops [{'stop': 0, 'budget_left': 0.2, 'returncode': 0}]
+2026-11-30 12:37:16 opus-q17-r2: editor exited 0 
+2026-11-30 12:37:16 opus-q17-r2: editing done in 226.3 min; {'saved': True, 'n_edits': 1, 'best_dev': [0.125, 0.2333]}
+2026-11-30 15:29:54 opus-q17-r2: TEST greedy accuracy=0.11 turn_credit=0.2422
+2026-11-30 15:36:22 fable-q17-r2: server ready (357s incl. free base eval); editor=claude-fable-5-2 effort=medium
+2026-11-30 19:15:02 fable-q17-r2: stops [{'stop': 0, 'budget_left': 3.0, 'returncode': 0}, {'stop': 1, 'budget_left': 0.0, 'returncode': 0}]
+2026-11-30 19:15:02 fable-q17-r2: editor exited 0 
+2026-11-30 19:15:02 fable-q17-r2: editing done in 218.7 min; {'saved': True, 'n_edits': 6, 'best_dev': [0.2, 0.3104]}
+2026-11-30 22:14:44 fable-q17-r2: TEST greedy accuracy=0.13 turn_credit=0.2855
+2026-11-30 22:21:36 climb-q17-r2: server ready (380s incl. free base eval); editor=climb
+2026-12-01 00:32:11 climb-q17-r2: editing done in 130.6 min; already finished by the editor (URLError)
+2026-12-01 01:36:47 climb-q17-r2: TEST greedy accuracy=0.09 turn_credit=0.2174
+2026-12-01 01:43:25 random-q17-r2: server ready (367s incl. free base eval); editor=random
+2026-12-01 03:53:42 random-q17-r2: editing done in 130.3 min; already finished by the editor (URLError)
+2026-12-01 04:57:45 random-q17-r2: TEST greedy accuracy=0.1 turn_credit=0.2254
+2026-12-01 04:57:45 all jobs done

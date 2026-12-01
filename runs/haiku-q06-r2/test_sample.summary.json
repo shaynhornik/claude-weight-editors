@@ -1,0 +1,65 @@
+{
+ "model": "Qwen/Qwen3-0.6B",
+ "split": "test",
+ "n": 100,
+ "sample": true,
+ "max_steps": 10,
+ "edits": {
+  "file": "runs/haiku-q06-r2/final_edits.pt",
+  "n_edits": 1,
+  "best_dev": {
+   "accuracy": 0.05,
+   "turn_credit": 0.1375,
+   "eval_no": 3
+  },
+  "ops": [
+   "token_logit_shift"
+  ]
+ },
+ "repetition_penalty": null,
+ "env": {
+  "python": "3.12.11",
+  "torch": "2.7.1+cu126",
+  "transformers": "5.24.1",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "commit": "edf260f7194ec4c972ad750451cd3f8938224eb2"
+ },
+ "runs": [
+  {
+   "seed": 1,
+   "accuracy": 0.05,
+   "correct": 5,
+   "turn_credit": 0.1327,
+   "seconds": 797.5,
+   "rounds": 16,
+   "mean_steps": 7.37,
+   "step_limit_hits": 0,
+   "bad_json": 4,
+   "repeat_calls": 9
+  },
+  {
+   "seed": 2,
+   "accuracy": 0.06,
+   "correct": 6,
+   "turn_credit": 0.1544,
+   "seconds": 654.0,
+   "rounds": 16,
+   "mean_steps": 7.35,
+   "step_limit_hits": 0,
+   "bad_json": 5,
+   "repeat_calls": 10
+  },
+  {
+   "seed": 3,
+   "accuracy": 0.08,
+   "correct": 8,
+   "turn_credit": 0.1572,
+   "seconds": 767.0,
+   "rounds": 17,
+   "mean_steps": 7.55,
+   "step_limit_hits": 1,
+   "bad_json": 6,
+   "repeat_calls": 21
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+2026-11-27 05:39:16 pilot-climb-q06: server ready (226s incl. free base eval); editor=climb
+2026-11-27 05:51:51 pilot-climb-q06: FAILED ConnectionResetError: [Errno 104] Connection reset by peer
+2026-11-27 05:52:44 pilot-climb-q06: editing already finished earlier; going straight to the test eval
+2026-11-27 06:31:03 pilot-climb-q06: TEST greedy accuracy=0.04 turn_credit=0.1185
+2026-11-27 06:35:22 pilot-haiku-q06: server ready (227s incl. free base eval); editor=claude-haiku-5-5
+2026-11-27 06:44:36 pilot-haiku-q06: editor exited 0 
+2026-11-27 06:44:36 pilot-haiku-q06: editing done in 9.2 min; {'saved': True, 'n_edits': 0, 'best_dev': [0.05, 0.1187]}
+2026-11-27 07:22:48 pilot-haiku-q06: TEST greedy accuracy=0.04 turn_credit=0.1185
+2026-11-27 07:29:39 haiku-q06-r1: server ready (227s incl. free base eval); editor=claude-haiku-5-5
+2026-11-27 07:40:15 haiku-q06-r1: editor exited 0 
+2026-11-27 07:40:15 haiku-q06-r1: editing done in 10.6 min; {'saved': True, 'n_edits': 0, 'best_dev': [0.05, 0.1187]}
+2026-11-27 07:58:40 haiku-q06-r1: server ready (228s incl. free base eval); editor=claude-haiku-5-5
+2026-11-27 08:18:19 restarted with no-edit reuse + settings arm
+2026-11-27 08:23:00 (stopped stray orchestrator started 08:18; rescue script restarts the queue after haiku-q06-r1)
+2026-11-27 08:27:17 haiku-q06-r1: editor exited (orchestrator was restarted mid-run; finished by rescue script); {"saved": true, "n_edits": 3, "best_dev": [0.05, 0.135]}
+2026-11-27 08:27:28 haiku-q06-r1: editing already finished earlier; going straight to the test eval
+2026-11-27 08:42:36 restart: nudge protocol (resume with fixed message while budget >= 1, max 6), 30-min shell timeout, transcript outside sandbox; haiku-q06-r1 natural-stop run set aside and rerun
+2026-11-27 08:46:56 haiku-q06-r1: server ready (227s incl. free base eval); editor=claude-haiku-5-5
+2026-11-27 10:16:21 haiku-q06-r1: stops [{'stop': 0, 'budget_left': 14.9, 'returncode': 0}, {'stop': 1, 'budget_left': 2.9, 'returncode': 0}, {'stop': 2, 'budget_left': 0.9, 'returncode': 0}]
+2026-11-27 10:16:23 haiku-q06-r1: editor exited 0 
+2026-11-27 10:16:23 haiku-q06-r1: editing done in 89.5 min; {'saved': True, 'n_edits': 1, 'best_dev': [0.05, 0.1375]}
+2026-11-27 10:16:55 HANDOFF: VPS orchestrator stopped; queue continues on the desktop (tmux we-orch, ~/research/weight-editors/orchestrator.log)

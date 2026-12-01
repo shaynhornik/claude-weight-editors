@@ -1,0 +1,6 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  24%|██▍       | 74/311 [00:00<00:00, 733.31it/s]Loading weights:  48%|████▊     | 148/311 [00:00<00:00, 546.98it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 1079.25it/s]
+{"seed": 0, "accuracy": 0.05, "correct": 5, "turn_credit": 0.1611, "seconds": 1173.6, "rounds": 50, "mean_steps": 12.48, "step_limit_hits": 43, "bad_json": 2, "repeat_calls": 311}
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  46%|████▌     | 142/311 [00:00<00:00, 1415.19it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 2930.33it/s]
+{"seed": 1, "accuracy": 0.06, "correct": 6, "turn_credit": 0.1599, "seconds": 1058.6, "rounds": 42, "mean_steps": 11.2, "step_limit_hits": 31, "bad_json": 7, "repeat_calls": 203}
+{"seed": 2, "accuracy": 0.07, "correct": 7, "turn_credit": 0.1712, "seconds": 1181.9, "rounds": 45, "mean_steps": 11.83, "step_limit_hits": 34, "bad_json": 8, "repeat_calls": 234}
+{"seed": 3, "accuracy": 0.08, "correct": 8, "turn_credit": 0.1745, "seconds": 1091.5, "rounds": 45, "mean_steps": 11.87, "step_limit_hits": 36, "bad_json": 7, "repeat_calls": 260}

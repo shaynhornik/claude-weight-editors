@@ -1,0 +1,21 @@
+#!/usr/bin/env python3
+"""Client for the edit server. Usage: ./edtool <op> ['<json args>']"""
+import json, os, sys, urllib.request, urllib.error
+here = os.path.dirname(os.path.abspath(__file__))
+cfg = json.load(open(os.path.join(here, ".edtool.json")))
+if len(sys.argv) < 2:
+    print("usage: ./edtool <op> ['<json args>']"); sys.exit(1)
+op = sys.argv[1]
+if op == "finish":
+    print(json.dumps({"error": "finish is not available to editors; just stop when you are done"})); sys.exit(1)
+try:
+    args = json.loads(sys.argv[2]) if len(sys.argv) > 2 else {}
+except json.JSONDecodeError as e:
+    print(json.dumps({"error": f"args must be JSON: {e}"})); sys.exit(1)
+req = urllib.request.Request(cfg["url"], data=json.dumps({"op": op, "args": args}).encode(),
+                             headers={"X-Token": cfg["token"], "Content-Type": "application/json"})
+try:
+    out = urllib.request.urlopen(req, timeout=3600).read().decode()
+except urllib.error.HTTPError as e:
+    out = e.read().decode()
+print(json.dumps(json.loads(out), indent=1))

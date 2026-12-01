@@ -1,0 +1,30 @@
+{
+ "model": "Qwen/Qwen3-1.7B",
+ "split": "test",
+ "n": 100,
+ "sample": false,
+ "max_steps": 10,
+ "edits": null,
+ "repetition_penalty": null,
+ "env": {
+  "python": "3.12.11",
+  "torch": "2.7.1+cu126",
+  "transformers": "5.24.1",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "commit": "7e876b0bee4f35294f73e016d11b72a921fa596d"
+ },
+ "runs": [
+  {
+   "seed": 0,
+   "accuracy": 0.1,
+   "correct": 10,
+   "turn_credit": 0.232,
+   "seconds": 894.3,
+   "rounds": 21,
+   "mean_steps": 8.11,
+   "step_limit_hits": 1,
+   "bad_json": 1,
+   "repeat_calls": 9
+  }
+ ]
+}

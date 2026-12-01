@@ -1,0 +1,46 @@
+{
+ "model": "Qwen/Qwen3-1.7B",
+ "split": "test",
+ "n": 100,
+ "sample": false,
+ "max_steps": 10,
+ "edits": {
+  "file": "runs/fable-q17-r2/final_edits.pt",
+  "n_edits": 6,
+  "best_dev": {
+   "accuracy": 0.2,
+   "turn_credit": 0.3104,
+   "eval_no": 10
+  },
+  "ops": [
+   "token_logit_shift",
+   "token_logit_shift",
+   "token_logit_shift",
+   "token_logit_shift",
+   "token_logit_shift",
+   "steer"
+  ]
+ },
+ "repetition_penalty": null,
+ "env": {
+  "python": "3.12.11",
+  "torch": "2.7.1+cu126",
+  "transformers": "5.24.1",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "commit": "f867860b9923b7bf1430cf069df70f600b0767f8"
+ },
+ "runs": [
+  {
+   "seed": 0,
+   "accuracy": 0.13,
+   "correct": 13,
+   "turn_credit": 0.2855,
+   "seconds": 2742.5,
+   "rounds": 45,
+   "mean_steps": 13.6,
+   "step_limit_hits": 50,
+   "bad_json": 4,
+   "repeat_calls": 285
+  }
+ ]
+}

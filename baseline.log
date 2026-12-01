@@ -1,0 +1,22 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 3123.79it/s]
+{"seed": 0, "accuracy": 0.05, "correct": 2, "turn_credit": 0.1187, "seconds": 244.9, "rounds": 14, "mean_steps": 7.3, "step_limit_hits": 1, "bad_json": 2, "repeat_calls": 10}
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 3283.55it/s]
+{"seed": 0, "accuracy": 0.0167, "correct": 1, "turn_credit": 0.0973, "seconds": 355.9, "rounds": 18, "mean_steps": 6.78, "step_limit_hits": 0, "bad_json": 1, "repeat_calls": 5}
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 3121.55it/s]
+{"seed": 0, "accuracy": 0.04, "correct": 4, "turn_credit": 0.1185, "seconds": 548.5, "rounds": 17, "mean_steps": 7.29, "step_limit_hits": 1, "bad_json": 3, "repeat_calls": 8}
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 3417.40it/s]
+{"seed": 1, "accuracy": 0.04, "correct": 4, "turn_credit": 0.1215, "seconds": 567.6, "rounds": 17, "mean_steps": 7.34, "step_limit_hits": 1, "bad_json": 4, "repeat_calls": 13}
+{"seed": 2, "accuracy": 0.05, "correct": 5, "turn_credit": 0.1365, "seconds": 565.4, "rounds": 14, "mean_steps": 7.3, "step_limit_hits": 0, "bad_json": 4, "repeat_calls": 13}
+{"seed": 3, "accuracy": 0.05, "correct": 5, "turn_credit": 0.1285, "seconds": 570.8, "rounds": 16, "mean_steps": 7.53, "step_limit_hits": 0, "bad_json": 1, "repeat_calls": 7}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  74%|███████▍  | 230/311 [00:00<00:00, 2299.34it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 3055.72it/s]
+{"seed": 0, "accuracy": 0.05, "correct": 2, "turn_credit": 0.1313, "seconds": 375.5, "rounds": 25, "mean_steps": 7.9, "step_limit_hits": 1, "bad_json": 0, "repeat_calls": 17}
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 3210.51it/s]
+{"seed": 0, "accuracy": 0.0833, "correct": 5, "turn_credit": 0.1814, "seconds": 606.7, "rounds": 16, "mean_steps": 7.77, "step_limit_hits": 0, "bad_json": 0, "repeat_calls": 3}
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 3116.79it/s]
+{"seed": 0, "accuracy": 0.1, "correct": 10, "turn_credit": 0.232, "seconds": 894.3, "rounds": 21, "mean_steps": 8.11, "step_limit_hits": 1, "bad_json": 1, "repeat_calls": 9}
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  56%|█████▌    | 174/311 [00:00<00:00, 1719.56it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 2935.15it/s]
+{"seed": 1, "accuracy": 0.08, "correct": 8, "turn_credit": 0.1924, "seconds": 958.1, "rounds": 25, "mean_steps": 8.28, "step_limit_hits": 2, "bad_json": 1, "repeat_calls": 10}
+{"seed": 2, "accuracy": 0.1, "correct": 10, "turn_credit": 0.227, "seconds": 890.5, "rounds": 14, "mean_steps": 7.93, "step_limit_hits": 1, "bad_json": 0, "repeat_calls": 11}
+{"seed": 3, "accuracy": 0.11, "correct": 11, "turn_credit": 0.2307, "seconds": 930.7, "rounds": 16, "mean_steps": 7.99, "step_limit_hits": 1, "bad_json": 1, "repeat_calls": 18}
+BASELINE-DONE

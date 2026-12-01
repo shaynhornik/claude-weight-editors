@@ -1,0 +1,3 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 3197.43it/s]
+{"seed": 0, "accuracy": 0.04, "correct": 4, "turn_credit": 0.1185, "seconds": 546.1, "rounds": 17, "mean_steps": 7.29, "step_limit_hits": 1, "bad_json": 3, "repeat_calls": 8}
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  51%|█████▏    | 160/311 [00:00<00:00, 1594.53it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 2926.77it/s]

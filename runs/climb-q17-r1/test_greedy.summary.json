@@ -1,0 +1,42 @@
+{
+ "model": "Qwen/Qwen3-1.7B",
+ "split": "test",
+ "n": 100,
+ "sample": false,
+ "max_steps": 10,
+ "edits": {
+  "file": "runs/climb-q17-r1/final_edits.pt",
+  "n_edits": 2,
+  "best_dev": {
+   "accuracy": 0.075,
+   "turn_credit": 0.175,
+   "eval_no": 5
+  },
+  "ops": [
+   "scale_mlp_neurons",
+   "scale_mlp_neurons"
+  ]
+ },
+ "repetition_penalty": null,
+ "env": {
+  "python": "3.12.11",
+  "torch": "2.7.1+cu126",
+  "transformers": "5.24.1",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "commit": "81fc4a63706c04177dd008bd434b22844167a54d"
+ },
+ "runs": [
+  {
+   "seed": 0,
+   "accuracy": 0.1,
+   "correct": 10,
+   "turn_credit": 0.2254,
+   "seconds": 872.0,
+   "rounds": 22,
+   "mean_steps": 7.98,
+   "step_limit_hits": 0,
+   "bad_json": 1,
+   "repeat_calls": 10
+  }
+ ]
+}

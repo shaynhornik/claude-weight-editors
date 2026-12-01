@@ -1,0 +1,42 @@
+{
+ "model": "Qwen/Qwen3-0.6B",
+ "split": "test",
+ "n": 100,
+ "sample": false,
+ "max_steps": 10,
+ "edits": {
+  "file": "runs/sonnet-q06-r1/final_edits.pt",
+  "n_edits": 2,
+  "best_dev": {
+   "accuracy": 0.075,
+   "turn_credit": 0.1833,
+   "eval_no": 16
+  },
+  "ops": [
+   "token_logit_shift",
+   "scale_attn_heads"
+  ]
+ },
+ "repetition_penalty": null,
+ "env": {
+  "python": "3.12.11",
+  "torch": "2.7.1+cu126",
+  "transformers": "5.24.1",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "commit": "482081e244cbd4ff5f32a41ad0dbedec991b0e03"
+ },
+ "runs": [
+  {
+   "seed": 0,
+   "accuracy": 0.04,
+   "correct": 4,
+   "turn_credit": 0.1439,
+   "seconds": 1105.4,
+   "rounds": 45,
+   "mean_steps": 12.37,
+   "step_limit_hits": 45,
+   "bad_json": 4,
+   "repeat_calls": 327
+  }
+ ]
+}
