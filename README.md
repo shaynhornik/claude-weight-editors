@@ -121,6 +121,8 @@ Benchmark task text embedded in the per-task result files comes from BFCL and ke
 
 Hornik, S. and Claude (Anthropic) (2026). *Can Claude Models Edit a Small Model's Weights? A Controlled Comparison of Four Editor Tiers on Multi-Turn Tool Use*. Zenodo. https://doi.org/10.5281/zenodo.24714840
 
+Shayn Hornik's ORCID iD: [0009-0006-2129-9939](https://orcid.org/0009-0006-2129-9939).
+
 ```bibtex
 @misc{hornik2026weighteditors,
   author = {Hornik, Shayn and {Claude (Anthropic)}},

@@ -3,7 +3,8 @@
   "upload_type": "software",
   "creators": [
     {
-      "name": "Hornik, Shayn"
+      "name": "Hornik, Shayn",
+      "orcid": "0009-0006-2129-9939"
     },
     {
       "name": "Claude (Anthropic)"

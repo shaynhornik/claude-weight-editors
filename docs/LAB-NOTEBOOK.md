@@ -528,6 +528,10 @@ integration was then enabled from the author's account. The v1.0 release went ou
 DOI 10.5281/zenodo.24714841 for v1.0 and 10.5281/zenodo.24714840 for all versions. v1.0.1 adds the DOI to the
 paper, README and CITATION.cff.
 
+**ORCID iD added (1 Dec, v1.0.2).** The first author's ORCID iD, 0009-0006-2129-9939, is now in the paper's title block, the
+README, CITATION.cff and .zenodo.json, so the Zenodo record links to it. The author line now spans three lines
+(one line ran off the page). No numbers or text of the study changed.
+
 ## Observations about the editors (qualitative, to be quantified)
 - Haiku reads the failure samples correctly: the failures are wrong tool choice (`rm` vs `cd`+`rm`+`rmdir`,
   `create_ticket` vs `touch`, `cp` vs `mv`), not formatting. It says outright that its levers (logit biases,
