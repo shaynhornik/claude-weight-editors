@@ -532,6 +532,9 @@ paper, README and CITATION.cff.
 README, CITATION.cff and .zenodo.json, so the Zenodo record links to it. The author line now spans three lines
 (one line ran off the page). No numbers or text of the study changed.
 
+**Contact email changed (2 Dec, v1.0.3).** At the first author's request, the title block now lists shayn@shaynhornik.com instead
+of the Gmail address. No other changes.
+
 ## Observations about the editors (qualitative, to be quantified)
 - Haiku reads the failure samples correctly: the failures are wrong tool choice (`rm` vs `cd`+`rm`+`rmdir`,
   `create_ticket` vs `touch`, `cp` vs `mv`), not formatting. It says outright that its levers (logit biases,

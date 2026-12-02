@@ -3,7 +3,7 @@ title: "Can Claude Models Edit a Small Model's Weights? A Controlled Comparison 
 author:
   - |
     Shayn Hornik, independent researcher\
-    shaynhornik@gmail.com, shayn.hornik@sinclair.edu\
+    shayn@shaynhornik.com, shayn.hornik@sinclair.edu\
     ORCID [0009-0006-2129-9939](https://orcid.org/0009-0006-2129-9939)
   - "Claude (Anthropic; Claude Opus 5.5 as AI research assistant)"
 date: "1 December 2026"
